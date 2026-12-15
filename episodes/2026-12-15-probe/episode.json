@@ -1,0 +1,12 @@
+{
+  "output": "videos/2026-12-15-probe.mp4",
+  "title": "Würdest du eher...? 🍕🍔 Pizza, Fliegen oder Handy? #shorts",
+  "questions": [
+    {"top": "Würdest du eher für immer nur Pizza 🍕", "bot": "nur Burger 🍔 essen?", "p": 64,
+     "top_visual": {"image": "pizza_card.png"}, "bot_visual": {"image": "burger_card.png"}},
+    {"top": "Lieber fliegen können 🦅", "bot": "unsichtbar sein 👻?", "p": 58,
+     "top_visual": {"emoji": "🦅", "grad": [[140,200,255],[40,90,180]]}, "bot_visual": {"emoji": "👻", "grad": [[60,60,90],[15,15,30]]}},
+    {"top": "Lieber 1 Jahr ohne Handy 📱", "bot": "1 Jahr ohne Süßes 🍭?", "p": 31,
+     "top_visual": {"emoji": "📱", "grad": [[70,70,80],[20,20,25]]}, "bot_visual": {"emoji": "🍭", "grad": [[255,150,210],[150,50,160]]}}
+  ]
+}
