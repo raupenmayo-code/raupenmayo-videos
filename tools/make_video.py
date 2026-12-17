@@ -101,6 +101,14 @@ def text_layer(text, size, fill=(255, 255, 255), maxw=820):
         if measure(tmp, t, f) <= maxw: cur = t
         else: lines.append(cur); cur = wd
     lines.append(cur)
+    # kein Einzelwort (ggf. + Emoji) allein in der letzten Zeile
+    if len(lines) > 1:
+        last = [w for w in lines[-1].split() if any(not is_emoji(c) for c in w)]
+        prev = lines[-2].split()
+        if len(last) <= 1 and len(prev) >= 3:
+            cand = " ".join([prev[-1]] + lines[-1].split())
+            if measure(tmp, cand, f) <= maxw:
+                lines[-2] = " ".join(prev[:-1]); lines[-1] = cand
     lh = int(size * 1.2)
     im = Image.new("RGBA", (W, lh * len(lines) + 20), (0, 0, 0, 0))
     d = ImageDraw.Draw(im)

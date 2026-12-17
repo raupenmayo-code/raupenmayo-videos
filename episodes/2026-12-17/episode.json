@@ -1,0 +1,12 @@
+{
+  "output": "videos/2026-12-17.mp4",
+  "title": "Vice City oder Los Santos? 🌴 WÜRDEST DU EHER…? GTA 6 EDITION #shorts",
+  "questions": [
+    {"top": "Würdest du eher in Vice City wohnen 🌴", "bot": "in Los Santos leben 🌆?", "p": 62,
+     "top_visual": {"image": "q1_top.jpg"}, "bot_visual": {"image": "q1_bot.jpg"}},
+    {"top": "Lieber einen Sportwagen fahren 🏎️", "bot": "ein Speedboot steuern 🚤?", "p": 47,
+     "top_visual": {"emoji": "🏎", "grad": [[255,90,90],[150,20,40]]}, "bot_visual": {"emoji": "🚤", "grad": [[90,220,255],[20,90,170]]}},
+    {"top": "Lieber 5 Fahndungssterne haben ⭐", "bot": "einen Alligator im Pool 🐊?", "p": 38,
+     "top_visual": {"emoji": "⭐", "grad": [[255,220,90],[200,110,10]]}, "bot_visual": {"emoji": "🐊", "grad": [[140,230,120],[30,110,60]]}}
+  ]
+}
