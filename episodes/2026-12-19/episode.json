@@ -1,0 +1,12 @@
+{
+  "output": "videos/2026-12-19.mp4",
+  "title": "Nether oder End? 🔥 WÜRDEST DU EHER…? MINECRAFT EDITION ⛏️ #shorts",
+  "questions": [
+    {"top": "Würdest du eher im Nether wohnen 🔥", "bot": "im End leben 🌌?", "p": 41,
+     "top_visual": {"image": "q1_top.jpg"}, "bot_visual": {"image": "q1_bot.jpg"}},
+    {"top": "Lieber mit der Elytra fliegen ✈️", "bot": "auf einem Pferd reiten 🐴?", "p": 68,
+     "top_visual": {"emoji": "✈", "grad": [[150,210,255],[40,90,180]]}, "bot_visual": {"emoji": "🐴", "grad": [[200,240,140],[60,130,50]]}},
+    {"top": "Lieber im Hardcore-Modus spielen 💀", "bot": "nur auf Friedlich spielen 🌸?", "p": 55,
+     "top_visual": {"emoji": "💀", "grad": [[120,40,50],[25,10,15]]}, "bot_visual": {"emoji": "🌸", "grad": [[255,200,230],[190,90,160]]}}
+  ]
+}
