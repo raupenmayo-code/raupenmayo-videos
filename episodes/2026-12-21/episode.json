@@ -1,0 +1,12 @@
+{
+  "output": "videos/2026-12-21.mp4",
+  "title": "Bankräuber oder Polizist? 💰 WÜRDEST DU EHER…? GTA 6 EDITION Teil 2 🚓 #shorts",
+  "questions": [
+    {"top": "Würdest du eher Bankräuber sein 💰", "bot": "Polizist in Vice City 🚓?", "p": 64,
+     "top_visual": {"emoji": "💰", "grad": [[150,230,120],[30,110,50]]}, "bot_visual": {"emoji": "🚓", "grad": [[110,170,255],[20,40,140]]}},
+    {"top": "Lieber nur Motorrad fahren 🏍️", "bot": "nur Helikopter fliegen 🚁?", "p": 44,
+     "top_visual": {"emoji": "🏍", "grad": [[255,170,80],[170,60,20]]}, "bot_visual": {"emoji": "🚁", "grad": [[150,220,255],[30,100,170]]}},
+    {"top": "Lieber für immer online spielen 🌐", "bot": "nur Story-Modus spielen 📖?", "p": 39,
+     "top_visual": {"emoji": "🌐", "grad": [[120,110,255],[40,20,140]]}, "bot_visual": {"emoji": "📖", "grad": [[255,140,200],[160,40,110]]}}
+  ]
+}
